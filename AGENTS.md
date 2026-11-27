@@ -8,7 +8,7 @@
 
 它不是需要编译或启动服务的应用。核心交付物是带 YAML frontmatter 的 `SKILL.md`、按需加载的 Markdown 参考资料、HTML 模板以及 Python 辅助脚本。agent 在运行时读取入口技能，入口技能根据用户意图路由到嵌套子技能，子技能再按说明读取资源或执行脚本。
 
-`skills/` 是本库技能源码的唯一事实来源（SSOT）。当前有 5 个集合入口和 34 个嵌套子技能。
+`skills/` 是本库技能源码的唯一事实来源（SSOT）。当前有 5 个集合入口和 35 个嵌套子技能。
 
 ## 技术栈与关键配置
 
@@ -40,7 +40,7 @@ skills/
 | --- | --- |
 | `yo-analy` | `explain-code`、`explain-project`、`agents-docs`、`explain-book`、`grill-me`、`extract-chat`、`tell-story`、`tell-me`、`skill-optimizer` |
 | `yo-dev` | `to-prd`、`brainstorm`、`impl-plans`、`git-worktrees`、`subagent-development`、`execute-plans`、`request-code-review`、`frontend-code-review` |
-| `yo-life` | `travel-planner`、`rm-ai-style`、`unslop` |
+| `yo-life` | `travel-planner`、`rm-ai-style`、`unslop`、`design-life-mean` |
 | `yo-novel` | `novel-create`、`novel-character`、`novel-write`、`novel-chapters`、`novel-progress`、`novel-style`、`novel-storyline` |
 | `yo-ui` | `layout`、`color`、`animate`、`adapt`、`optimize`、`polish`、`critique` |
 
