@@ -1,5 +1,5 @@
 ---
-name: rm-ai-style
+name: novel-deslop
 description: 去除中文文章、社交内容、书面特稿与小说中的 AI 写作痕迹，使文字自然、精准并保留作者声音；改写后附五维质量评分。适用于去 AI 味、改得像人话、改自然、humanize 等请求；通用多语言全面清理可使用 unslop。
 ---
 
