@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10.0 (2026-11-30)
+
+- feat: novel scan review story, update style write, mv deslop
+- feat: rm and init
+- feat: add design-life-mean
+
 ## 1.9.3 (2026-11-19)
 
 - feat: novel optimizer
