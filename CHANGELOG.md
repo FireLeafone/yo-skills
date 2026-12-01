@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.1 (2026-12-01)
+
+- feat: optimizer novel deslop write
+
 ## 1.10.0 (2026-11-30)
 
 - feat: novel scan review story, update style write, mv deslop
