@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.4 (2026-12-04)
+
+- feat: update novel skill
+
 ## 1.10.3 (2026-12-04)
 
 - feat: novel-write optimize

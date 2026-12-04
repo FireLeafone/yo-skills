@@ -14,11 +14,11 @@ compatibility: 需要 Node.js 18+ 运行随附校验脚本；无需 npm 依赖�
 
 14 流派（`references/genre-styles/`）：追妻火葬场、总裁豪门、世情打脸、宅斗宫斗、年代重生打脸、脑洞设定流、复仇打脸、甜宠、男频都市反杀、双男主、悬疑（含民俗）、校园青春暗恋、仙侠奇幻末世、通用短篇。
 
-3 份冷路径文件**仅命中时按需读**：有 `对标/`/`拆文库/`/参考书 → `references/benchmark-recall.md`；管理习惯 → `references/author-memory.md`（完成即停）；作者要求派助手 → `references/agent-calls.md`。
+2 份冷路径文件**仅命中时按需读**：有 `对标/`/`拆文库/`/参考书 → `references/benchmark-recall.md`；作者要求派助手 → `references/agent-calls.md`。
 
-> 默认由当前 agent 完成。只有作者明确要求派写手且宿主确有可用子代理时，才读 `references/agent-calls.md` 并派发；没有可用子代理就自己写并明说，不虚构派发结果。已有 `.story/作者记忆/` 时，写前跑 `node {skill 根}/scripts/author_memory_commit.js query --workspace {工作区} --book-root {项目目录} --kind prose_style --kind story_design [--genre {题材}] [--workflow 短篇]`（去味仅 `prose_style`），`lines` 作倾向，没装下的交稿原话告知。
+> 默认由当前 agent 完成。只有作者明确要求派写手且宿主确有可用子代理时，才读 `references/agent-calls.md` 并派发；没有可用子代理就自己写并明说，不虚构派发结果。
 
-优先级：本次要求 ＞ `设定.md`「文风约定」「作者已定」 ＞ 作者记忆 ＞ 对标原文切片 ＞ 题材包 ＞ 本文件默认。
+优先级：本次要求 ＞ `设定.md`「文风约定」「作者已定」 ＞ 对标原文切片 ＞ 题材包 ＞ 本文件默认。
 
 ## 输出路径与安全
 

@@ -195,7 +195,7 @@ function finalStatus(length, quality) {
 }
 
 function actionsFor(status, length) {
-  if (status === 'ready') return ['save-and-sync-progress'];
+  if (status === 'ready') return ['sync-progress'];
   if (status === 'review_required') {
     const actions = ['review-original-text', 'revise-or-keep-with-reason'];
     if (length.status === 'over') actions.push('compress-once');
@@ -213,7 +213,7 @@ function actionsFor(status, length) {
 
 function plainReport(result) {
   const verdicts = {
-    ready: '检查通过，可以保存并同步进度。',
+    ready: '检查通过，可以同步进度。',
     review_required: `没有确定性硬伤，但有 ${result.quality.review_required_items.length} 处风格项需要读原文复核。`,
     needs_decision: '没有确定性硬伤，但字数不在范围内，需要作者决定。',
     blocked: '有必须修复的问题，修复后再检查。',
