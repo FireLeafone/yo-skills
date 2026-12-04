@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.3 (2026-12-04)
+
+- feat: novel-write optimize
+
 ## 1.10.2 (2026-12-03)
 
 - feat: optimize novel-write
