@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.10.6 (2026-12-07)
+
+- feat: optimizer deslop
+- Merge branch 'main' into dev
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- Merge branch 'dev'
+- chore: merge dev
+- Merge branch 'dev'
+
 ## 1.10.5 (2026-12-06)
 
 - feat: optimizer skill
