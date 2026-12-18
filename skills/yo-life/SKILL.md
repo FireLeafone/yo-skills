@@ -19,6 +19,7 @@ Yo-Life 是日常生活辅助技能的集合入口。根据你的需求，自动
 |--------|------|------|-----------|
 | **travel-planner** | `reference/travel-planner/` | 旅行策划与路书交付：简版行程资料 → tripData.json → 交付级 roadbook-v2 HTML/PDF；亦支持目的地推荐、多维信息采集、行程编排与预算编制 | "旅行计划"、"行程规划"、"路书"、"roadbook"、"行程单"、"报价单"、"定制游方案" |
 | **unslop** | `reference/unslop/` | 去除任何文章中的 AI 痕迹：31 类痕迹模式清单（内容 / 语言 / 风格 / 沟通产物 / 填充 / 行话 / 平实表达）+「加入灵魂」重写，适用于任何语言与体裁，更全面彻底 | "unslop"、"彻底去 AI"、"全面去痕迹"、"像真人写的"、"太 AI 了" |
+| **literary-style-imitate** | `reference/literary-style-imitate/` | 分析文学样本文风并建立风格画像，模仿目标作者或文风进行新写、续写、改写与润色，支持风格对比和留样盲测 | "文风模仿"、"文笔分析"、"写得像某作者"、"照这个文风写"、"风格画像"、"风格对比" |
 | **design-life-mean** | `reference/design-life-mean/` | 以斯坦福《人生意义设计课》方法进行 6-9 个问题的多轮深度对话，从日常细节中找出被忽略的意义时刻，交付《个人意义设计手册》 | "人生意义"、"人生没意思"、"人生迷茫"、"找不到热爱"、"人生设计"、"意义时刻"、"人生罗盘"、"平行人生"、"斯坦福人生设计课" |
 
 **模式选择提示（travel-planner 两种工作模式）**:
@@ -39,6 +40,7 @@ Yo-Life 是日常生活辅助技能的集合入口。根据你的需求，自动
 
 - `/yo-life travel-planner ...` → 加载 `reference/travel-planner/SKILL.md`
 - `/yo-life unslop ...` → 加载 `reference/unslop/SKILL.md`
+- `/yo-life literary-style-imitate ...` → 加载 `reference/literary-style-imitate/SKILL.md`
 - `/yo-life design-life-mean ...` → 加载 `reference/design-life-mean/SKILL.md`
 
 将 `/yo-life <子技能名>` 之后的剩余内容作为任务传递。
@@ -51,6 +53,7 @@ Yo-Life 是日常生活辅助技能的集合入口。根据你的需求，自动
 |--------------|-----------|
 | 旅行、旅游、行程、路书、roadbook、行程单、报价单、定制游、目的地推荐、旅行计划、攻略、去哪玩 | **travel-planner** |
 | unslop、彻底去 AI、全面去痕迹、通用去 AI 味、英文去 AI、像真人写的 | **unslop** |
+| 文风模仿、文笔分析、风格画像、写得像某作者、学习这段文字、照这个文风写、文学改写、小说续写、风格对比、风格盲测 | **literary-style-imitate** |
 | 人生意义、人生没意思、人生迷茫、活着为了什么、找不到热爱或使命、人生设计、意义时刻、人生罗盘、平行人生、斯坦福人生设计课 | **design-life-mean** |
 
 **推断步骤：**
@@ -62,6 +65,7 @@ Yo-Life 是日常生活辅助技能的集合入口。根据你的需求，自动
 ## 歧义处理
 
 - 泛化的“去 AI 味”且未指明体裁 → 默认 **unslop**
+- 以目标作者或样本文风为约束进行新写、续写、改写、润色、风格分析或对比 → **literary-style-imitate**；仅要求清理 AI 痕迹 → **unslop**
 - 同时要求旅行策划与客户路书交付 → 先确认旅行方案，再进入 **travel-planner** 的路书交付模式
 - 用户明显处于情绪危机、想要快速建议或职业规划，而不是自我探索 → 不启动 **design-life-mean** 的访谈，先回应当下需要
 - 多个子技能都匹配且无法按上述规则区分时，说明分工并询问，不并行执行
