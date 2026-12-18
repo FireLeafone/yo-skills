@@ -42,6 +42,7 @@ compatibility: 确定性预检与追踪脚本需要 Node.js 18+；无需 npm 依
 参考文件不可读时必须用本节并在「这次怎么审的」注明按内置标准审。
 
 通用网文内容 rubric：
+
 - 核心卖点：围绕明确卖点推进，缺卖点至少 S2。
 - 冲突推进：有真实阻碍、私心反咬、代价或信息推进；纯闲聊或零阻力走过场/反派降智送人头至少 S2。
 - 任务卡点：受阻卡出意外变数、代价或伏笔；可删水戏或送头走过场至少 S3。
@@ -81,15 +82,17 @@ compatibility: 确定性预检与追踪脚本需要 Node.js 18+；无需 npm 依
 
    短篇同时必读 `references/short-deslop.md`（覆盖通用去味默认值），并按 `设定.md`「平台基调」核格式、引号与导语。将已加载标准压成 5–12 条审查基准包摘要供 solo/子 Agent 共用。
 4. **确定性预检（只报告不改稿）**：含本地正文路径时运行本 skill 脚本（`--mode=auto` 对 `正文.md` 自动走 short 模式，非 `正文.md` 短篇传 `--mode=short`）：
+
    ```bash
    node scripts/normalize-punctuation.js --check --mode=auto <正文文件...>
    node scripts/check-ai-patterns.js --check --fail-on=review_required --mode=auto <正文文件...>
    node scripts/check-degeneration.js --check --fail-on=review_required <正文文件...>
    ```
-   - `normalize-punctuation.js` 的 `ellipsis`、`em-dash`（仅报畸形/粘连破折号，标准 `——` 不报）、`double-hyphen`、`markdown-divider` 归 `format`；`check-ai-patterns.js` 的 `em-dash` 独立归 `prose` 密度复核（二者不再去重），默认 `--quote-mode keep`。
-   - `check-ai-patterns.js` 的 `review_required` / `advisory` 作 `prose` 候选，按 `style_resolution` 与 `deslop-guide.md`（短篇叠 `short-deslop.md`）复核后定级。
-   - `check-degeneration.js` 的 blocking（复读/截断/占位符/粗体残留/tier1 工程词）归 S1/S2 `prose`（建议重写该段），review_required（屏蔽拼音/作者元信息行）归 S2，advisory 归 S3。
-   - `novel-review` 不改正文、设定或大纲（改稿转 `/yo-novel novel-deslop`）；仅 full/lean 追踪维护可动 `追踪/`，分批可写 **.novel-review/state.md**。
+
+- `normalize-punctuation.js` 的 `ellipsis`、`em-dash`（仅报畸形/粘连破折号，标准 `——` 不报）、`double-hyphen`、`markdown-divider` 归 `format`；`check-ai-patterns.js` 的 `em-dash` 独立归 `prose` 密度复核（二者不再去重），默认 `--quote-mode keep`。
+- `check-ai-patterns.js` 的 `review_required` / `advisory` 作 `prose` 候选，按 `style_resolution` 与 `deslop-guide.md`（短篇叠 `short-deslop.md`）复核后定级。
+- `check-degeneration.js` 的 blocking（复读/截断/占位符/粗体残留/tier1 工程词）归 S1/S2 `prose`（建议重写该段），review_required（屏蔽拼音/作者元信息行）归 S2，advisory 归 S3。
+- `novel-review` 不改正文、设定或大纲（改稿转 `/yo-novel novel-deslop`）；仅 full/lean 追踪维护可动 `追踪/`，分批可写 **.novel-review/state.md**。
 
 ## 统一 Findings Schema
 

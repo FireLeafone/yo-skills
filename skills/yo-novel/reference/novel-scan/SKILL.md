@@ -5,7 +5,6 @@ description: >
   支持长篇的起点、番茄、晋江、七猫、刺猬猫，以及短篇的番茄短故事、知乎盐言、七猫短篇、黑岩、点众。
   用户提到“扫榜”“网文排行”“长篇/短篇什么火”“起点/番茄/晋江/七猫榜单”“新书风向”“短篇风口”
   “根据榜单推荐选题”或具体平台的新书、热门作品分析时使用；即使用户没有说“扫榜”，但要求用当前市场样本决定写什么，也应使用。
-  不适用于单本文风提取（novel-style）、正文审稿（novel-review）或直接创作（novel-write / novel-story）。
 compatibility: 聚合与起点部分采集需要 Node.js；其他自动采集还需 Chrome CDP 和 agent-browser CLI。缺少浏览器环境时可改用用户提供的榜单或历史候选。
 argument-hint: "[long|short] [platform] [direction]"
 ---
