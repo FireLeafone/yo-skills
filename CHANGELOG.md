@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11.1 (2026-12-18)
+
+- Merge branch 'dev' of https://github.com/FireLeafone/yo-skills into dev
+- chore: update CHANGELOG
+- feat: story slop
+
 ## 1.11.0 (2026-12-18)
 
 - feat: add literary-style-imitate skill
