@@ -8,24 +8,6 @@
 ## 1.10.6 (2026-12-07)
 
 - feat: optimizer deslop
-- Merge branch 'main' into dev
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- Merge branch 'dev'
-- chore: merge dev
-- Merge branch 'dev'
 
 ## 1.10.5 (2026-12-06)
 
@@ -109,9 +91,7 @@
 - feat: comment update
 - feat: optimizer explain-book
 - feat: update explain-book
-- Merge branch 'dev' of https://github.com/FireLeafone/yo-skills into dev
 - feat: init explain-book
-- Merge branch 'main' into dev
 - chore: config
 - feat: test novel-style
 - feat: test novel-style
