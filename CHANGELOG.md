@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.11.0 (2026-12-18)
+
+- feat: add literary-style-imitate skill
+- chore: update
+
 ## 1.10.6 (2026-12-07)
 
 - feat: optimizer deslop
