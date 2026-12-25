@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.11.2 (2026-12-25)
+
+- feat: add 语气词
+
 ## 1.11.1 (2026-12-18)
 
 - Merge branch 'dev' of https://github.com/FireLeafone/yo-skills into dev
